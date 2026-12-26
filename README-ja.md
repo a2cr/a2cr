@@ -1,5 +1,7 @@
 # A2CR 日本語概要
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-a2cr-a2cr-48c8cd2f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-a2cr-a2cr-48c8cd2f)
+
 A2CR (Agent-to-Agent Context Relay) は、Codex、Claude Code、Cursor などの
 MCP 対応 AI エージェントが、長い作業の途中状態を次の AI window に渡すための
 ローカル MCP ワークスペースです。
