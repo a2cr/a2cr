@@ -8,6 +8,8 @@
 [![CI](https://github.com/a2cr/a2cr/actions/workflows/ci.yml/badge.svg)](https://github.com/a2cr/a2cr/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Glama MCP](https://glama.ai/mcp/servers/a2cr/a2cr/badges/card.svg)](https://glama.ai/mcp/servers/a2cr/a2cr)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-a2cr-a2cr-48c8cd2f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-a2cr-a2cr-48c8cd2f)
+
 
 <!-- mcp-name: io.github.a2cr/a2cr-mcp -->
 
